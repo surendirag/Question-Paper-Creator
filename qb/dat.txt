@@ -1,0 +1,9 @@
+What is the purpose of binary files in Python?
+###
+State the difference between text mode and binary mode when opening a file in Python.
+###
+How can you read a binary file in Python?
+###
+What is the purpose of the 'rb' and 'wb' modes when opening a binary file in Python?
+###
+State one advantage of using binary files for data storage in a Python program.

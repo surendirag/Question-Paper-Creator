@@ -1,0 +1,9 @@
+What is an exception in Python? Give an example.
+###
+State the purpose of the try-except block in Python.
+###
+What is the difference between the except and finally blocks in Python?
+###
+Name one built-in exception in Python that is raised when a user attempts to divide a number by zero.
+###
+State one advantage of using exception handling in a Python program.

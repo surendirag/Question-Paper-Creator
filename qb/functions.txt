@@ -1,0 +1,9 @@
+What is a function in Python? State one advantage of using functions.
+###
+What is the purpose of the return statement in a Python function?
+###
+Differentiate between function arguments and function parameters.
+###
+What is the difference between a function with a return value and a function without a return value?
+###
+State one situation where a function can be used in a Python program.

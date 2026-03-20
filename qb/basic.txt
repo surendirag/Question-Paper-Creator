@@ -1,0 +1,9 @@
+What is the purpose of the print() function in Python, and how is it used to output text to the screen?
+###
+How do you declare and initialize variables in Python, and what are the basic data types that are supported by the language?
+###
+What is the difference between the = and == operators in Python, and how are they used in assignment and comparison statements?
+###
+How do you use the if-else statement in Python to control the flow of a program based on conditions or decisions?
+###
+What is the purpose of the for loop in Python, and how is it used to iterate over a sequence of elements, such as a list or a string?

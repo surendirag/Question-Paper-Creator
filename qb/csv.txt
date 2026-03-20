@@ -1,0 +1,9 @@
+What is the purpose of the csv module in Python?
+###
+State the difference between the reader and writer objects in the csv module.
+###
+How can you read a CSV file in Python using the csv module?
+###
+What is the purpose of the delimiter parameter when working with CSV files in Python?
+###
+State one advantage of using CSV files for data storage in a Python program.

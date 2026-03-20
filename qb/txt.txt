@@ -1,0 +1,9 @@
+What is the purpose of the open() function in Python when working with text files?
+###
+State the difference between the 'r' and 'w' modes when opening a text file in Python.
+###
+What is the purpose of the read() method when working with text files in Python?
+###
+Name one method that can be used to write a string to a text file in Python.
+###
+State one advantage of using text files for data storage in a Python program.
